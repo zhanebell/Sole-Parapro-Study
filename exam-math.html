@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Practice Exam — ParaPro Study</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Home</a>
+      <h1>🔢 Mathematics Practice Exam</h1>
+      <p class="tagline">30 questions · No calculator · Click an answer to reveal the explanation.</p>
+    </div>
+  </header>
+
+  <main class="container exam-container">
+
+    <div class="exam-controls">
+      <div class="score-bar">
+        <span id="score-display">Score: 0 / 0 answered</span>
+      </div>
+      <div class="control-btns">
+        <button class="btn btn--outline" onclick="revealAll()">Reveal All Answers</button>
+        <button class="btn btn--danger" onclick="resetExam()">Reset Exam</button>
+      </div>
+    </div>
+
+    <!-- ─── SECTION 1: Number Sense & Basic Algebra ─── -->
+    <h2 class="section-label">Section 1 — Number Sense &amp; Basic Algebra</h2>
+    <div class="question-list" id="quiz">
+
+      <!-- Q1 -->
+      <div class="q-card" id="q1">
+        <p class="q-text"><span class="q-num">1.</span> What is the value of <strong>3/4 + 5/8</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q1" data-val="A">A) 8/12</button>
+          <button class="opt" data-q="q1" data-val="B">B) 11/8</button>
+          <button class="opt" data-q="q1" data-val="C">C) 1/2</button>
+          <button class="opt" data-q="q1" data-val="D">D) 3/2</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 11/8 (= 1 3/8)</strong>
+          <p>Convert 3/4 to eighths: 6/8. Then 6/8 + 5/8 = 11/8.</p>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="q-card" id="q2">
+        <p class="q-text"><span class="q-num">2.</span> Solve for x: <strong>2x + 3 = 11</strong></p>
+        <div class="options">
+          <button class="opt" data-q="q2" data-val="A">A) x = 3</button>
+          <button class="opt" data-q="q2" data-val="B">B) x = 7</button>
+          <button class="opt" data-q="q2" data-val="C">C) x = 4</button>
+          <button class="opt" data-q="q2" data-val="D">D) x = 5</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) x = 4</strong>
+          <p>Subtract 3 from both sides: 2x = 8. Divide by 2: x = 4.</p>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="q-card" id="q3">
+        <p class="q-text"><span class="q-num">3.</span> What is <strong>15% of 80</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q3" data-val="A">A) 10</button>
+          <button class="opt" data-q="q3" data-val="B">B) 12</button>
+          <button class="opt" data-q="q3" data-val="C">C) 15</button>
+          <button class="opt" data-q="q3" data-val="D">D) 16</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 12</strong>
+          <p>15% = 0.15. 0.15 × 80 = 12. Or: 10% of 80 = 8, 5% = 4, total = 12.</p>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="q-card" id="q4">
+        <p class="q-text"><span class="q-num">4.</span> Evaluate using order of operations: <strong>3 + 4 × 2 − 1</strong></p>
+        <div class="options">
+          <button class="opt" data-q="q4" data-val="A">A) 13</button>
+          <button class="opt" data-q="q4" data-val="B">B) 10</button>
+          <button class="opt" data-q="q4" data-val="C">C) 14</button>
+          <button class="opt" data-q="q4" data-val="D">D) 9</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 10</strong>
+          <p>PEMDAS: multiply first → 4 × 2 = 8. Then 3 + 8 − 1 = 10.</p>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="q-card" id="q5">
+        <p class="q-text"><span class="q-num">5.</span> A student scored 18 out of 25 on a quiz. What percentage did they earn?</p>
+        <div class="options">
+          <button class="opt" data-q="q5" data-val="A">A) 68%</button>
+          <button class="opt" data-q="q5" data-val="B">B) 70%</button>
+          <button class="opt" data-q="q5" data-val="C">C) 72%</button>
+          <button class="opt" data-q="q5" data-val="D">D) 75%</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 72%</strong>
+          <p>18 ÷ 25 = 0.72 = 72%.</p>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="q-card" id="q6">
+        <p class="q-text"><span class="q-num">6.</span> Which of the following is equivalent to <strong>0.375</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q6" data-val="A">A) 1/4</button>
+          <button class="opt" data-q="q6" data-val="B">B) 3/8</button>
+          <button class="opt" data-q="q6" data-val="C">C) 2/5</button>
+          <button class="opt" data-q="q6" data-val="D">D) 3/5</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 3/8</strong>
+          <p>3 ÷ 8 = 0.375. Alternatively: 0.375 = 375/1000 = 3/8 when simplified.</p>
+        </div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="q-card" id="q7">
+        <p class="q-text"><span class="q-num">7.</span> A class has a ratio of boys to girls of <strong>3:5</strong>. If there are 24 students total, how many are girls?</p>
+        <div class="options">
+          <button class="opt" data-q="q7" data-val="A">A) 9</button>
+          <button class="opt" data-q="q7" data-val="B">B) 12</button>
+          <button class="opt" data-q="q7" data-val="C">C) 15</button>
+          <button class="opt" data-q="q7" data-val="D">D) 16</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 15</strong>
+          <p>Total parts = 3 + 5 = 8. Each part = 24 ÷ 8 = 3. Girls = 5 × 3 = 15.</p>
+        </div>
+      </div>
+
+      <!-- Q8 -->
+      <div class="q-card" id="q8">
+        <p class="q-text"><span class="q-num">8.</span> Simplify: <strong>5(2x − 3) + 4x</strong></p>
+        <div class="options">
+          <button class="opt" data-q="q8" data-val="A">A) 14x − 15</button>
+          <button class="opt" data-q="q8" data-val="B">B) 14x − 3</button>
+          <button class="opt" data-q="q8" data-val="C">C) 10x − 15</button>
+          <button class="opt" data-q="q8" data-val="D">D) 10x − 3</button>
+        </div>
+        <div class="reveal-box" data-answer="A">
+          <strong>Correct Answer: A) 14x − 15</strong>
+          <p>Distribute: 10x − 15 + 4x = 14x − 15.</p>
+        </div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="q-card" id="q9">
+        <p class="q-text"><span class="q-num">9.</span> A coat originally costs $120 and is on sale for <strong>25% off</strong>. What is the sale price?</p>
+        <div class="options">
+          <button class="opt" data-q="q9" data-val="A">A) $85</button>
+          <button class="opt" data-q="q9" data-val="B">B) $90</button>
+          <button class="opt" data-q="q9" data-val="C">C) $95</button>
+          <button class="opt" data-q="q9" data-val="D">D) $96</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) $90</strong>
+          <p>25% of $120 = $30. Sale price = $120 − $30 = $90.</p>
+        </div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="q-card" id="q10">
+        <p class="q-text"><span class="q-num">10.</span> Which inequality is true?</p>
+        <div class="options">
+          <button class="opt" data-q="q10" data-val="A">A) 3/5 &gt; 7/10</button>
+          <button class="opt" data-q="q10" data-val="B">B) 2/3 &lt; 5/9</button>
+          <button class="opt" data-q="q10" data-val="C">C) 4/7 &lt; 5/8</button>
+          <button class="opt" data-q="q10" data-val="D">D) 1/2 &gt; 3/5</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 4/7 &lt; 5/8</strong>
+          <p>Convert to decimals: 4/7 ≈ 0.571, 5/8 = 0.625. So 4/7 &lt; 5/8. ✓</p>
+        </div>
+      </div>
+
+    </div><!-- end Section 1 -->
+
+    <!-- ─── SECTION 2: Geometry & Measurement ─── -->
+    <h2 class="section-label">Section 2 — Geometry &amp; Measurement</h2>
+    <div class="question-list">
+
+      <!-- Q11 -->
+      <div class="q-card" id="q11">
+        <p class="q-text"><span class="q-num">11.</span> What is the <strong>area of a rectangle</strong> with length 9 cm and width 4 cm?</p>
+        <div class="options">
+          <button class="opt" data-q="q11" data-val="A">A) 13 cm²</button>
+          <button class="opt" data-q="q11" data-val="B">B) 26 cm²</button>
+          <button class="opt" data-q="q11" data-val="C">C) 36 cm²</button>
+          <button class="opt" data-q="q11" data-val="D">D) 40 cm²</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 36 cm²</strong>
+          <p>Area = length × width = 9 × 4 = 36 cm².</p>
+        </div>
+      </div>
+
+      <!-- Q12 -->
+      <div class="q-card" id="q12">
+        <p class="q-text"><span class="q-num">12.</span> What is the <strong>perimeter of a triangle</strong> with sides 5, 7, and 11?</p>
+        <div class="options">
+          <button class="opt" data-q="q12" data-val="A">A) 21</button>
+          <button class="opt" data-q="q12" data-val="B">B) 23</button>
+          <button class="opt" data-q="q12" data-val="C">C) 25</button>
+          <button class="opt" data-q="q12" data-val="D">D) 27</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 23</strong>
+          <p>Perimeter = sum of all sides = 5 + 7 + 11 = 23.</p>
+        </div>
+      </div>
+
+      <!-- Q13 -->
+      <div class="q-card" id="q13">
+        <p class="q-text"><span class="q-num">13.</span> A circle has a radius of 7. What is its <strong>area</strong>? (Use π ≈ 3.14)</p>
+        <div class="options">
+          <button class="opt" data-q="q13" data-val="A">A) 43.96</button>
+          <button class="opt" data-q="q13" data-val="B">B) 153.86</button>
+          <button class="opt" data-q="q13" data-val="C">C) 21.98</button>
+          <button class="opt" data-q="q13" data-val="D">D) 98.0</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 153.86</strong>
+          <p>Area = π × r² = 3.14 × 49 = 153.86.</p>
+        </div>
+      </div>
+
+      <!-- Q14 -->
+      <div class="q-card" id="q14">
+        <p class="q-text"><span class="q-num">14.</span> The sum of angles in any triangle is always:</p>
+        <div class="options">
+          <button class="opt" data-q="q14" data-val="A">A) 90°</button>
+          <button class="opt" data-q="q14" data-val="B">B) 180°</button>
+          <button class="opt" data-q="q14" data-val="C">C) 270°</button>
+          <button class="opt" data-q="q14" data-val="D">D) 360°</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 180°</strong>
+          <p>The interior angles of any triangle always sum to 180°.</p>
+        </div>
+      </div>
+
+      <!-- Q15 -->
+      <div class="q-card" id="q15">
+        <p class="q-text"><span class="q-num">15.</span> How many feet are in <strong>3 yards</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q15" data-val="A">A) 6 feet</button>
+          <button class="opt" data-q="q15" data-val="B">B) 9 feet</button>
+          <button class="opt" data-q="q15" data-val="C">C) 12 feet</button>
+          <button class="opt" data-q="q15" data-val="D">D) 36 feet</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 9 feet</strong>
+          <p>1 yard = 3 feet. 3 yards × 3 = 9 feet.</p>
+        </div>
+      </div>
+
+      <!-- Q16 -->
+      <div class="q-card" id="q16">
+        <p class="q-text"><span class="q-num">16.</span> What is the <strong>volume of a rectangular box</strong> that is 4 cm × 3 cm × 5 cm?</p>
+        <div class="options">
+          <button class="opt" data-q="q16" data-val="A">A) 20 cm³</button>
+          <button class="opt" data-q="q16" data-val="B">B) 47 cm³</button>
+          <button class="opt" data-q="q16" data-val="C">C) 60 cm³</button>
+          <button class="opt" data-q="q16" data-val="D">D) 12 cm³</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 60 cm³</strong>
+          <p>Volume = l × w × h = 4 × 3 × 5 = 60 cm³.</p>
+        </div>
+      </div>
+
+      <!-- Q17 -->
+      <div class="q-card" id="q17">
+        <p class="q-text"><span class="q-num">17.</span> On a coordinate plane, which point is in <strong>Quadrant II</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q17" data-val="A">A) (3, 4)</button>
+          <button class="opt" data-q="q17" data-val="B">B) (−2, 5)</button>
+          <button class="opt" data-q="q17" data-val="C">C) (−1, −3)</button>
+          <button class="opt" data-q="q17" data-val="D">D) (4, −2)</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) (−2, 5)</strong>
+          <p>Quadrant II has negative x and positive y. (−2, 5) fits: x &lt; 0, y &gt; 0.</p>
+        </div>
+      </div>
+
+      <!-- Q18 -->
+      <div class="q-card" id="q18">
+        <p class="q-text"><span class="q-num">18.</span> A right angle measures exactly:</p>
+        <div class="options">
+          <button class="opt" data-q="q18" data-val="A">A) 45°</button>
+          <button class="opt" data-q="q18" data-val="B">B) 60°</button>
+          <button class="opt" data-q="q18" data-val="C">C) 90°</button>
+          <button class="opt" data-q="q18" data-val="D">D) 180°</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 90°</strong>
+          <p>A right angle is defined as exactly 90°, forming an "L" shape.</p>
+        </div>
+      </div>
+
+      <!-- Q19 -->
+      <div class="q-card" id="q19">
+        <p class="q-text"><span class="q-num">19.</span> The <strong>circumference</strong> of a circle with diameter 10 is closest to: (π ≈ 3.14)</p>
+        <div class="options">
+          <button class="opt" data-q="q19" data-val="A">A) 15.7</button>
+          <button class="opt" data-q="q19" data-val="B">B) 31.4</button>
+          <button class="opt" data-q="q19" data-val="C">C) 62.8</button>
+          <button class="opt" data-q="q19" data-val="D">D) 78.5</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 31.4</strong>
+          <p>C = π × d = 3.14 × 10 = 31.4.</p>
+        </div>
+      </div>
+
+      <!-- Q20 -->
+      <div class="q-card" id="q20">
+        <p class="q-text"><span class="q-num">20.</span> Two angles are supplementary. One measures 65°. What is the other?</p>
+        <div class="options">
+          <button class="opt" data-q="q20" data-val="A">A) 25°</button>
+          <button class="opt" data-q="q20" data-val="B">B) 35°</button>
+          <button class="opt" data-q="q20" data-val="C">C) 115°</button>
+          <button class="opt" data-q="q20" data-val="D">D) 125°</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 115°</strong>
+          <p>Supplementary angles sum to 180°. 180° − 65° = 115°.</p>
+        </div>
+      </div>
+
+    </div><!-- end Section 2 -->
+
+    <!-- ─── SECTION 3: Data Analysis & Interpretation ─── -->
+    <h2 class="section-label">Section 3 — Data Analysis &amp; Interpretation</h2>
+    <div class="question-list">
+
+      <!-- Q21 -->
+      <div class="q-card" id="q21">
+        <p class="q-text"><span class="q-num">21.</span> A student scored 70, 85, 90, 75, and 80 on five tests. What is the <strong>mean (average)</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q21" data-val="A">A) 75</button>
+          <button class="opt" data-q="q21" data-val="B">B) 78</button>
+          <button class="opt" data-q="q21" data-val="C">C) 80</button>
+          <button class="opt" data-q="q21" data-val="D">D) 85</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 80</strong>
+          <p>Sum = 70 + 85 + 90 + 75 + 80 = 400. Mean = 400 ÷ 5 = 80.</p>
+        </div>
+      </div>
+
+      <!-- Q22 -->
+      <div class="q-card" id="q22">
+        <p class="q-text"><span class="q-num">22.</span> Find the <strong>median</strong> of: 3, 7, 2, 9, 5</p>
+        <div class="options">
+          <button class="opt" data-q="q22" data-val="A">A) 3</button>
+          <button class="opt" data-q="q22" data-val="B">B) 5</button>
+          <button class="opt" data-q="q22" data-val="C">C) 7</button>
+          <button class="opt" data-q="q22" data-val="D">D) 9</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 5</strong>
+          <p>First sort: 2, 3, 5, 7, 9. The middle value (3rd of 5) is 5.</p>
+        </div>
+      </div>
+
+      <!-- Q23 -->
+      <div class="q-card" id="q23">
+        <p class="q-text"><span class="q-num">23.</span> In the data set 4, 8, 4, 6, 10, 4, what is the <strong>mode</strong>?</p>
+        <div class="options">
+          <button class="opt" data-q="q23" data-val="A">A) 4</button>
+          <button class="opt" data-q="q23" data-val="B">B) 6</button>
+          <button class="opt" data-q="q23" data-val="C">C) 8</button>
+          <button class="opt" data-q="q23" data-val="D">D) 10</button>
+        </div>
+        <div class="reveal-box" data-answer="A">
+          <strong>Correct Answer: A) 4</strong>
+          <p>The mode is the value that appears most often. 4 appears 3 times.</p>
+        </div>
+      </div>
+
+      <!-- Q24 -->
+      <div class="q-card" id="q24">
+        <p class="q-text"><span class="q-num">24.</span> What is the <strong>range</strong> of the data set: 12, 5, 18, 9, 3?</p>
+        <div class="options">
+          <button class="opt" data-q="q24" data-val="A">A) 9</button>
+          <button class="opt" data-q="q24" data-val="B">B) 13</button>
+          <button class="opt" data-q="q24" data-val="C">C) 15</button>
+          <button class="opt" data-q="q24" data-val="D">D) 18</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 15</strong>
+          <p>Range = max − min = 18 − 3 = 15.</p>
+        </div>
+      </div>
+
+      <!-- Q25 -->
+      <div class="q-card" id="q25">
+        <p class="q-text"><span class="q-num">25.</span> A bar graph shows monthly rainfall: Jan=2", Feb=4", Mar=3". What was the <strong>total rainfall</strong> over the 3 months?</p>
+        <div class="options">
+          <button class="opt" data-q="q25" data-val="A">A) 7"</button>
+          <button class="opt" data-q="q25" data-val="B">B) 8"</button>
+          <button class="opt" data-q="q25" data-val="C">C) 9"</button>
+          <button class="opt" data-q="q25" data-val="D">D) 10"</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 9"</strong>
+          <p>2 + 4 + 3 = 9 inches total.</p>
+        </div>
+      </div>
+
+      <!-- Q26 -->
+      <div class="q-card" id="q26">
+        <p class="q-text"><span class="q-num">26.</span> A pie chart shows that 40% of students chose math as their favorite subject. If the class has 30 students, how many chose math?</p>
+        <div class="options">
+          <button class="opt" data-q="q26" data-val="A">A) 8</button>
+          <button class="opt" data-q="q26" data-val="B">B) 10</button>
+          <button class="opt" data-q="q26" data-val="C">C) 12</button>
+          <button class="opt" data-q="q26" data-val="D">D) 15</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 12</strong>
+          <p>40% × 30 = 0.40 × 30 = 12 students.</p>
+        </div>
+      </div>
+
+      <!-- Q27 -->
+      <div class="q-card" id="q27">
+        <p class="q-text"><span class="q-num">27.</span> A bag has 3 red, 4 blue, and 3 green marbles. What is the <strong>probability</strong> of randomly picking a blue marble?</p>
+        <div class="options">
+          <button class="opt" data-q="q27" data-val="A">A) 3/10</button>
+          <button class="opt" data-q="q27" data-val="B">B) 2/5</button>
+          <button class="opt" data-q="q27" data-val="C">C) 1/2</button>
+          <button class="opt" data-q="q27" data-val="D">D) 3/4</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 2/5</strong>
+          <p>Total marbles = 10. P(blue) = 4/10 = 2/5.</p>
+        </div>
+      </div>
+
+      <!-- Q28 -->
+      <div class="q-card" id="q28">
+        <p class="q-text"><span class="q-num">28.</span> A line graph shows a student's reading level rising from grade 3 to grade 6. This is an example of a:</p>
+        <div class="options">
+          <button class="opt" data-q="q28" data-val="A">A) Negative trend</button>
+          <button class="opt" data-q="q28" data-val="B">B) No trend</button>
+          <button class="opt" data-q="q28" data-val="C">C) Positive trend</button>
+          <button class="opt" data-q="q28" data-val="D">D) Cyclic trend</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) Positive trend</strong>
+          <p>A rising line on a graph indicates a positive (upward) trend over time.</p>
+        </div>
+      </div>
+
+      <!-- Q29 -->
+      <div class="q-card" id="q29">
+        <p class="q-text"><span class="q-num">29.</span> Scores in a class: 60, 70, 70, 80, 80, 80, 90. The mean is approximately:</p>
+        <div class="options">
+          <button class="opt" data-q="q29" data-val="A">A) 72.9</button>
+          <button class="opt" data-q="q29" data-val="B">B) 75.7</button>
+          <button class="opt" data-q="q29" data-val="C">C) 78.6</button>
+          <button class="opt" data-q="q29" data-val="D">D) 80.0</button>
+        </div>
+        <div class="reveal-box" data-answer="B">
+          <strong>Correct Answer: B) 75.7</strong>
+          <p>Sum = 60+70+70+80+80+80+90 = 530. Mean = 530 ÷ 7 ≈ 75.7.</p>
+        </div>
+      </div>
+
+      <!-- Q30 -->
+      <div class="q-card" id="q30">
+        <p class="q-text"><span class="q-num">30.</span> A table shows test scores for 4 students: 88, 92, 76, 84. A 5th student joins and the new mean is 86. What was the 5th student's score?</p>
+        <div class="options">
+          <button class="opt" data-q="q30" data-val="A">A) 86</button>
+          <button class="opt" data-q="q30" data-val="B">B) 88</button>
+          <button class="opt" data-q="q30" data-val="C">C) 90</button>
+          <button class="opt" data-q="q30" data-val="D">D) 92</button>
+        </div>
+        <div class="reveal-box" data-answer="C">
+          <strong>Correct Answer: C) 90</strong>
+          <p>New total = 86 × 5 = 430. Old total = 88+92+76+84 = 340. 5th score = 430 − 340 = 90.</p>
+        </div>
+      </div>
+
+    </div><!-- end Section 3 -->
+
+    <div class="final-score-banner" id="final-score" style="display:none;">
+      <h2>🎉 You completed the exam!</h2>
+      <p id="final-score-text"></p>
+      <button class="btn btn--primary" onclick="resetExam()">Try Again</button>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ParaPro Study Guide &mdash; Mathematics Section &mdash; 2026</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

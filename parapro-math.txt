@@ -1,0 +1,92 @@
+## 📊 Overview: Math Section Structure
+
+* **Number of questions:** 30 multiple-choice questions. ([240 Tutoring][2])
+* **Calculator use:** **Not allowed** — you must compute by hand (mental math/scratch work). ([Union Test Prep][3])
+* **Time:** Total exam time is ~2.5 hours (90 questions across three areas), so math is about ~50 minutes if evenly paced. ([ETS ParaPro][1])
+* **Focus:** Questions assess both **core mathematical skills** and the ability to **apply those skills** in classroom-relevant or real-world contexts. ([ETS ParaPro][1])
+
+---
+
+## 🧠 Core Content Categories (Topics You Must Know)
+
+The math section is generally grouped into **three major conceptual areas**:
+
+1. **Number Sense & Basic Algebra**
+2. **Geometry & Measurement**
+3. **Data Analysis & Interpretation**
+   *(These are common topic buckets used in official study materials and prep guides.)* ([Union Test Prep][3])
+
+---
+
+## 📌 Detailed Breakdown of Math Content
+
+### 1. **Number Sense & Basic Algebra**
+
+This is typically the largest category and covers foundational arithmetic and introductory algebra.
+
+**Skills tested:**
+
+* Basic operations: addition, subtraction, multiplication, division with whole numbers, fractions, and decimals. ([Union Test Prep][3])
+* **Fractions:** simplifying, comparing, converting to decimals/percentages. ([Quizlet][4])
+* **Decimals & Percentages:** conversions, percentage increases/decreases, tipping, sales tax, etc. ([Quizlet][4])
+* **Ratios, proportions, and rates** (e.g., density, speed-like problems). ([Union Test Prep][5])
+* **Order of operations** (PEMDAS). ([Quizlet][6])
+* **Introductory algebra:** solve simple linear equations (e.g., *2x + 3 = 11*), basic expressions, inequalities. ([Union Test Prep][5])
+* **Estimation & number sense:** mentally approximating sensible answers before calculating. ([Union Test Prep][3])
+
+**Level:** equivalent to **upper middle school to early high school basic algebra** — not advanced algebra or calculus.
+
+---
+
+### 2. **Geometry & Measurement**
+
+Questions in this category focus on understanding shapes, measurement units, and spatial reasoning.
+
+**Topics include:**
+
+* **Area and perimeter** of common 2D shapes (rectangles, triangles, circles). ([Effortless Math][7])
+* **Volume** basics (rectangular prisms). ([Effortless Math][7])
+* **Angle relationships** and basic geometry facts (e.g., sum of angles in triangles). ([Effortless Math][7])
+* **Units and conversions** (metric and U.S. units). ([Union Test Prep][5])
+* **Coordinate plane basics** (reading simple graph points). ([Union Test Prep][5])
+
+**Level:** generally **middle-school geometry**; focuses on understanding and applying formulas, not complex proofs.
+
+---
+
+### 3. **Data Analysis & Interpretation**
+
+These questions assess your ability to read, interpret, and draw conclusions from data.
+
+**Data skills tested:**
+
+* Interpret **tables**, **bar graphs**, **line graphs**, and **pie charts**. ([Union Test Prep][5])
+* Compute **mean, median, mode**, and sometimes **range**. ([Union Test Prep][5])
+* Understand percentages in data contexts. ([Union Test Prep][5])
+* Basic probability and counting. ([Union Test Prep][5])
+* Analyze trends or make predictions based on data sets. ([Union Test Prep][5])
+
+**Level:** corresponds roughly to **middle school to early high school statistics** concepts.
+
+---
+
+## 📝 How Questions Are Formatted
+
+On the exam, math items are **selected‐response multiple-choice**, with answer options typically listed A–D or A–E. You may encounter variations in how you interact with items on screen (e.g., selecting from drop-downs or clicking on graphs), but the core math part remains multiple-choice. ([Union Test Prep][5])
+
+**Example formats you might see:**
+
+* **Straight computational problems** (e.g., “What is 3/4 + 5/8?”) ([Quizlet][4])
+* **Word problems** requiring translation of a scenario into math. ([Quizlet][4])
+* **Graph/chart interpretation** questions. ([Union Test Prep][5])
+* **Real-world context problems** linking math to everyday situations. ([Union Test Prep][5])
+
+---
+
+## 📚 Difficulty & Skill Level
+
+The math section aims to assess **functional mathematics needed to assist in classroom instruction**:
+
+* Most material is at the **middle school to basic high school level**. ([Union Test Prep][3])
+* No advanced calculus, trigonometry, or high-level algebra topics appear. ([Union Test Prep][3])
+* A strong understanding of **basics**, solid fluency with arithmetic, and comfort interpreting data will take you far.

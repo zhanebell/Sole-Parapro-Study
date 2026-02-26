@@ -1,0 +1,390 @@
+/* ─── Reset & Base ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0f1117;
+  --surface: #1a1d27;
+  --surface-2: #21253a;
+  --border: #2e3250;
+  --accent: #6c63ff;
+  --accent-light: #8b85ff;
+  --green: #22c55e;
+  --red: #ef4444;
+  --yellow: #facc15;
+  --text: #e2e8f0;
+  --text-muted: #8892b0;
+  --radius: 12px;
+  --font: 'Segoe UI', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ─── Header ─── */
+.site-header {
+  background: linear-gradient(135deg, #1a1d27 0%, #13172a 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 2rem 0 1.5rem;
+}
+
+.site-header h1 {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #fff;
+}
+
+.site-header .tagline {
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+  font-size: 1rem;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--accent-light);
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  transition: color 0.2s;
+}
+.back-link:hover { color: #fff; }
+
+/* ─── Intro Banner ─── */
+.intro-banner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.intro-banner h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent-light);
+}
+
+.intro-banner p { color: var(--text-muted); margin-bottom: 1rem; }
+
+.fact-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.fact-list li {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 0.35rem 1rem;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+/* ─── Section Title ─── */
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1.25rem;
+  color: #fff;
+}
+
+/* ─── Card Grid (Home) ─── */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem 1.5rem;
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:not(.card--coming):hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 32px rgba(108, 99, 255, 0.2);
+}
+
+.card--coming { opacity: 0.5; cursor: not-allowed; }
+
+.card-icon { font-size: 2rem; }
+.card h3 { font-size: 1.2rem; font-weight: 700; color: #fff; }
+.card p { font-size: 0.9rem; color: var(--text-muted); flex-grow: 1; }
+
+.card-cta {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-light);
+}
+
+.card--math { border-top: 3px solid var(--accent); }
+.card--reading { border-top: 3px solid var(--green); }
+.card--writing { border-top: 3px solid var(--yellow); }
+
+.coming-soon-badge {
+  display: inline-block;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* ─── Tips Section ─── */
+.tips-section {
+  margin: 3rem 0;
+}
+
+.tips-section h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: #fff;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.tip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.25rem 1.5rem;
+}
+
+.tip-num {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--border);
+  display: block;
+  margin-bottom: 0.4rem;
+  line-height: 1;
+}
+
+.tip h4 { font-size: 0.95rem; color: var(--accent-light); margin-bottom: 0.4rem; }
+.tip p  { font-size: 0.875rem; color: var(--text-muted); }
+
+/* ─── Exam Page ─── */
+.exam-container { padding-top: 2rem; padding-bottom: 4rem; }
+
+.exam-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#score-display {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent-light);
+}
+
+.control-btns { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+/* ─── Buttons ─── */
+.btn {
+  font-family: var(--font);
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+.btn:hover { opacity: 0.85; transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn--primary { background: var(--accent); color: #fff; }
+.btn--outline  { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.btn--outline:hover { border-color: var(--accent); color: var(--accent-light); }
+.btn--danger   { background: transparent; color: var(--red); border: 1px solid var(--red); }
+.btn--danger:hover { background: var(--red); color: #fff; }
+
+/* ─── Section Label ─── */
+.section-label {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-light);
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+  margin: 2.5rem 0 1.25rem;
+  letter-spacing: 0.3px;
+}
+
+/* ─── Question List ─── */
+.question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ─── Question Card ─── */
+.q-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: border-color 0.3s;
+}
+
+.q-card.answered-correct { border-color: var(--green); }
+.q-card.answered-wrong   { border-color: var(--red); }
+
+.q-text {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.q-num {
+  font-weight: 800;
+  color: var(--accent-light);
+  margin-right: 0.3rem;
+}
+
+/* ─── Answer Options ─── */
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.6rem;
+}
+
+.opt {
+  font-family: var(--font);
+  font-size: 0.9rem;
+  text-align: left;
+  padding: 0.65rem 1rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  line-height: 1.4;
+}
+
+.opt:hover:not(:disabled) {
+  background: #2a2f4a;
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.opt:disabled { cursor: default; }
+
+.opt.correct {
+  background: rgba(34, 197, 94, 0.15);
+  border-color: var(--green);
+  color: var(--green);
+  font-weight: 600;
+}
+
+.opt.wrong {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: var(--red);
+  color: var(--red);
+}
+
+/* ─── Reveal Box ─── */
+.reveal-box {
+  display: none;
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  background: rgba(108, 99, 255, 0.08);
+  border: 1px solid rgba(108, 99, 255, 0.3);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text);
+  animation: fadeIn 0.3s ease;
+}
+
+.reveal-box.visible { display: block; }
+
+.reveal-box strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.reveal-box em { color: var(--yellow); }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Final Score Banner ─── */
+.final-score-banner {
+  margin-top: 3rem;
+  background: linear-gradient(135deg, #1e2240, #1a1d27);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.final-score-banner h2 { font-size: 1.6rem; margin-bottom: 0.6rem; }
+.final-score-banner p  { color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.1rem; }
+
+/* ─── Footer ─── */
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 4rem;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 600px) {
+  .exam-controls { flex-direction: column; align-items: flex-start; }
+  .options { grid-template-columns: 1fr 1fr; }
+}
